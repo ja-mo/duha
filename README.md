@@ -157,7 +157,7 @@ ISC
 
 ## 👨‍💻 نویسنده / Author
 
-**Jamal Mohannadi** - [GitHub](https://github.com/ja-mo)
+**Mohammad Jamalzadeh** - [GitHub](https://github.com/ja-mo)
 
 ## 🤝 مشارکت / Contributing
 
